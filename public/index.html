@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>FoodPanda API</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+
+    <h1>FoodPanda API</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Foods</a>
+      <a href="#">Orders</a>
+    </nav>
+
+  </header>
+
+  <section class="hero">
+
+    <h2>Fast Food Delivery</h2>
+
+    <p>Order delicious food instantly</p>
+
+  </section>
+
+  <div class="container">
+
+    <h2 class="section-title">Available Foods</h2>
+
+    <div class="foods" id="foods"></div>
+
+    <div class="admin">
+
+      <h2>Add New Food</h2>
+
+      <input type="text" id="name" placeholder="Food Name">
+
+      <input type="text" id="restaurant" placeholder="Restaurant">
+
+      <input type="number" id="price" placeholder="Price">
+
+      <button class="btn" onclick="addFood()">
+        Add Food
+      </button>
+
+    </div>
+
+    <div class="receipt">
+
+      <h2>Latest Receipt</h2>
+
+      <div id="receiptData">
+        No orders yet
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    <p>FoodPanda Clone © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
